@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-04T10:56:42.374327",
+    "last_updated": "2026-12-05T03:23:21.539040",
     "location": "Sakarya, Adapazarı",
     "timeline": {
         "start": "18:00",
@@ -7,8 +7,8 @@
     },
     "moon_phase": {
         "name": "Hilal (Son)",
-        "illumination": 19,
-        "angle": 308
+        "illumination": 14,
+        "angle": 316
     },
     "meteor_showers": [
         "Taurids (Northern)",
@@ -19,43 +19,43 @@
             "hour": "18:00",
             "cloud": 100,
             "visibility": 23080.0,
-            "humidity": 87
+            "humidity": 83
         },
         {
             "hour": "19:00",
             "cloud": 100,
             "visibility": 22160.0,
-            "humidity": 89
+            "humidity": 84
         },
         {
             "hour": "20:00",
-            "cloud": 95,
+            "cloud": 99,
             "visibility": 21260.0,
-            "humidity": 87
+            "humidity": 81
         },
         {
             "hour": "21:00",
             "cloud": 100,
             "visibility": 20340.0,
-            "humidity": 87
+            "humidity": 83
         },
         {
             "hour": "22:00",
-            "cloud": 100,
+            "cloud": 95,
             "visibility": 20880.0,
-            "humidity": 86
+            "humidity": 84
         },
         {
             "hour": "23:00",
             "cloud": 100,
             "visibility": 21440.0,
-            "humidity": 87
+            "humidity": 86
         },
         {
             "hour": "00:00",
-            "cloud": 92,
+            "cloud": 100,
             "visibility": 21980.0,
-            "humidity": 87
+            "humidity": 88
         },
         {
             "hour": "01:00",
@@ -65,41 +65,41 @@
         },
         {
             "hour": "02:00",
-            "cloud": 100,
-            "visibility": 25240.0,
-            "humidity": 88
-        },
-        {
-            "hour": "03:00",
             "cloud": 99,
-            "visibility": 26880.0,
+            "visibility": 25240.0,
             "humidity": 89
         },
         {
-            "hour": "04:00",
+            "hour": "03:00",
             "cloud": 92,
-            "visibility": 28720.0,
+            "visibility": 26880.0,
             "humidity": 91
+        },
+        {
+            "hour": "04:00",
+            "cloud": 89,
+            "visibility": 28720.0,
+            "humidity": 92
         },
         {
             "hour": "05:00",
             "cloud": 99,
             "visibility": 30560.0,
-            "humidity": 89
+            "humidity": 91
         },
         {
             "hour": "06:00",
             "cloud": 100,
             "visibility": 32400.0,
-            "humidity": 92
+            "humidity": 94
         }
     ],
     "objects": [
         {
             "name": "Ay",
             "type": "moon",
-            "rise": "04:38",
-            "set": "14:31",
+            "rise": "05:43",
+            "set": "14:56",
             "visible": true,
             "altitude_graph": [
                 -38.6,
@@ -121,7 +121,7 @@
         {
             "name": "Merkür",
             "type": "planet",
-            "rise": "06:52",
+            "rise": "06:56",
             "set": "16:42",
             "visible": true,
             "altitude_graph": [
@@ -144,8 +144,8 @@
         {
             "name": "Venüs",
             "type": "planet",
-            "rise": "04:30",
-            "set": "15:28",
+            "rise": "04:29",
+            "set": "15:27",
             "visible": true,
             "altitude_graph": [
                 -29.0,
@@ -167,8 +167,8 @@
         {
             "name": "Mars",
             "type": "planet",
-            "rise": "23:41",
-            "set": "13:17",
+            "rise": "23:38",
+            "set": "13:14",
             "visible": true,
             "altitude_graph": [
                 -36.3,
@@ -190,8 +190,8 @@
         {
             "name": "Jüpiter",
             "type": "planet",
-            "rise": "23:11",
-            "set": "12:53",
+            "rise": "23:07",
+            "set": "12:49",
             "visible": true,
             "altitude_graph": [
                 -35.9,
@@ -213,8 +213,8 @@
         {
             "name": "Satürn",
             "type": "planet",
-            "rise": "14:32",
-            "set": "02:42",
+            "rise": "14:28",
+            "set": "02:38",
             "visible": true,
             "altitude_graph": [
                 36.4,
@@ -236,21 +236,6 @@
     ],
     "iss_passes": [
         {
-            "start": "14:06",
-            "max_elev": 14,
-            "end": "14:10"
-        },
-        {
-            "start": "15:41",
-            "max_elev": 57,
-            "end": "15:48"
-        },
-        {
-            "start": "17:18",
-            "max_elev": 13,
-            "end": "17:22"
-        },
-        {
             "start": "08:16",
             "max_elev": 16,
             "end": "08:20"
@@ -269,6 +254,16 @@
             "start": "13:06",
             "max_elev": 11,
             "end": "13:09"
+        },
+        {
+            "start": "14:41",
+            "max_elev": 28,
+            "end": "14:47"
+        },
+        {
+            "start": "16:17",
+            "max_elev": 32,
+            "end": "16:23"
         }
     ],
     "lists": {

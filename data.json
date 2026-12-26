@@ -1,14 +1,14 @@
 {
-    "last_updated": "2026-12-25T02:12:21.479442",
+    "last_updated": "2026-12-26T02:03:56.795332",
     "location": "Sakarya, Adapazarı",
     "timeline": {
         "start": "18:00",
         "end": "06:00"
     },
     "moon_phase": {
-        "name": "Dolunay",
-        "illumination": 98,
-        "angle": 195
+        "name": "Şişkin Ay",
+        "illumination": 94,
+        "angle": 209
     },
     "meteor_showers": [
         "Ursids"
@@ -16,258 +16,248 @@
     "weather_hourly": [
         {
             "hour": "18:00",
-            "cloud": 100,
-            "visibility": 38480.0,
-            "humidity": 61
+            "cloud": 91,
+            "visibility": 7020.0,
+            "humidity": 91
         },
         {
             "hour": "19:00",
-            "cloud": 100,
-            "visibility": 35660.0,
-            "humidity": 69
+            "cloud": 92,
+            "visibility": 5400.0,
+            "humidity": 92
         },
         {
             "hour": "20:00",
             "cloud": 100,
-            "visibility": 35660.0,
-            "humidity": 72
+            "visibility": 9180.0,
+            "humidity": 93
         },
         {
             "hour": "21:00",
             "cloud": 100,
-            "visibility": 32320.0,
-            "humidity": 74
+            "visibility": 6140.0,
+            "humidity": 93
         },
         {
             "hour": "22:00",
             "cloud": 100,
-            "visibility": 29160.0,
-            "humidity": 75
+            "visibility": 3300.0,
+            "humidity": 93
         },
         {
             "hour": "23:00",
             "cloud": 100,
-            "visibility": 29160.0,
-            "humidity": 79
+            "visibility": 5160.0,
+            "humidity": 93
         },
         {
             "hour": "00:00",
             "cloud": 100,
-            "visibility": 29160.0,
-            "humidity": 87
+            "visibility": 11300.0,
+            "humidity": 94
         },
         {
             "hour": "01:00",
             "cloud": 100,
-            "visibility": 25120.0,
-            "humidity": 89
+            "visibility": 7660.0,
+            "humidity": 93
         },
         {
             "hour": "02:00",
             "cloud": 100,
-            "visibility": 29160.0,
-            "humidity": 90
+            "visibility": 6400.0,
+            "humidity": 93
         },
         {
             "hour": "03:00",
             "cloud": 100,
-            "visibility": 29180.0,
+            "visibility": 8780.0,
             "humidity": 94
         },
         {
             "hour": "04:00",
             "cloud": 100,
-            "visibility": 29180.0,
-            "humidity": 98
+            "visibility": 5720.0,
+            "humidity": 93
         },
         {
             "hour": "05:00",
             "cloud": 100,
-            "visibility": 32340.0,
-            "humidity": 98
+            "visibility": 4940.0,
+            "humidity": 92
         },
         {
             "hour": "06:00",
             "cloud": 100,
-            "visibility": 29180.0,
-            "humidity": 94
+            "visibility": 5320.0,
+            "humidity": 93
         }
     ],
     "objects": [
         {
             "name": "Ay",
             "type": "moon",
-            "rise": "19:16",
-            "set": "10:26",
+            "rise": "20:37",
+            "set": "10:59",
             "visible": true,
             "altitude_graph": [
-                -0.0,
-                9.3,
-                19.4,
-                30.0,
-                40.8,
-                51.7,
-                62.2,
-                70.9,
-                74.4,
-                69.5,
-                60.2,
-                49.6,
-                38.5
+                -11.5,
+                -3.1,
+                6.3,
+                16.5,
+                27.2,
+                38.1,
+                48.9,
+                59.0,
+                67.2,
+                70.4,
+                66.4,
+                57.8,
+                47.4
             ],
-            "distance_km": "351.267"
+            "distance_km": "354.092"
         },
         {
             "name": "Merkür",
             "type": "planet",
-            "rise": "08:12",
-            "set": "17:11",
+            "rise": "08:16",
+            "set": "17:13",
             "visible": true,
             "altitude_graph": [
-                -9.1,
-                -19.7,
-                -30.8,
-                -42.1,
-                -53.3,
-                -63.8,
-                -71.9,
-                -73.2,
-                -66.6,
-                -56.6,
-                -45.5,
-                -34.1,
-                -23.0
+                -8.6,
+                -19.2,
+                -30.3,
+                -41.6,
+                -52.8,
+                -63.4,
+                -71.7,
+                -73.5,
+                -67.1,
+                -57.2,
+                -46.1,
+                -34.8,
+                -23.6
             ],
-            "distance_km": "215.469.891"
+            "distance_km": "215.729.477"
         },
         {
             "name": "Venüs",
             "type": "planet",
-            "rise": "04:31",
-            "set": "14:59",
+            "rise": "04:32",
+            "set": "14:58",
             "visible": true,
             "altitude_graph": [
-                -34.2,
-                -45.0,
-                -54.5,
-                -61.1,
-                -62.7,
-                -58.4,
-                -50.0,
-                -39.8,
-                -28.7,
-                -17.4,
-                -6.2,
-                4.7,
-                14.7
+                -34.4,
+                -45.2,
+                -54.7,
+                -61.4,
+                -62.9,
+                -58.5,
+                -50.2,
+                -39.9,
+                -28.8,
+                -17.5,
+                -6.3,
+                4.5,
+                14.5
             ],
-            "distance_km": "89.668.202"
+            "distance_km": "90.798.177"
         },
         {
             "name": "Mars",
             "type": "planet",
-            "rise": "22:46",
-            "set": "12:11",
+            "rise": "22:43",
+            "set": "12:08",
             "visible": true,
             "altitude_graph": [
                 -37.7,
-                -34.3,
-                -27.9,
-                -19.3,
-                -9.4,
-                1.4,
-                12.6,
-                24.0,
-                35.1,
-                45.5,
-                54.2,
-                59.6,
-                59.6
+                -34.1,
+                -27.5,
+                -18.9,
+                -8.9,
+                2.0,
+                13.2,
+                24.6,
+                35.7,
+                46.0,
+                54.6,
+                59.7,
+                59.4
             ],
-            "distance_km": "145.365.949"
+            "distance_km": "144.127.119"
         },
         {
             "name": "Jüpiter",
             "type": "planet",
-            "rise": "21:47",
-            "set": "11:26",
+            "rise": "21:43",
+            "set": "11:22",
             "visible": true,
             "altitude_graph": [
-                -33.0,
-                -27.2,
-                -19.2,
-                -9.7,
-                0.9,
-                12.0,
-                23.4,
-                34.7,
-                45.4,
-                54.8,
-                61.2,
-                62.4,
-                57.7
+                -32.7,
+                -26.7,
+                -18.6,
+                -9.0,
+                1.6,
+                12.8,
+                24.2,
+                35.4,
+                46.1,
+                55.3,
+                61.5,
+                62.2,
+                57.2
             ],
-            "distance_km": "701.983.754"
+            "distance_km": "700.101.615"
         },
         {
             "name": "Satürn",
             "type": "planet",
-            "rise": "13:10",
-            "set": "01:20",
+            "rise": "13:06",
+            "set": "01:17",
             "visible": true,
             "altitude_graph": [
-                46.3,
-                49.9,
-                49.1,
-                44.1,
-                36.1,
-                26.2,
-                15.4,
-                4.1,
-                -7.3,
-                -18.4,
-                -28.8,
-                -37.9,
-                -44.7
+                46.6,
+                50.0,
+                48.9,
+                43.7,
+                35.5,
+                25.6,
+                14.7,
+                3.4,
+                -8.0,
+                -19.0,
+                -29.4,
+                -38.4,
+                -45.0
             ],
-            "distance_km": "1.386.988.906"
+            "distance_km": "1.389.461.071"
         }
     ],
     "iss_passes": [
         {
-            "start": "05:32",
-            "max_elev": 13,
-            "end": "05:36"
+            "start": "06:06",
+            "max_elev": 22,
+            "end": "06:11"
         },
         {
-            "start": "07:08",
-            "max_elev": 40,
-            "end": "07:14"
+            "start": "07:42",
+            "max_elev": 50,
+            "end": "07:48"
         },
         {
-            "start": "08:44",
-            "max_elev": 20,
-            "end": "08:49"
+            "start": "00:15",
+            "max_elev": 42,
+            "end": "00:20"
         },
         {
-            "start": "23:43",
-            "max_elev": 10,
-            "end": "23:45"
+            "start": "01:51",
+            "max_elev": 24,
+            "end": "01:56"
         },
         {
-            "start": "01:16",
-            "max_elev": 73,
-            "end": "01:22"
-        },
-        {
-            "start": "02:53",
-            "max_elev": 16,
-            "end": "02:57"
-        },
-        {
-            "start": "04:31",
+            "start": "03:29",
             "max_elev": 11,
-            "end": "04:33"
+            "end": "03:31"
         }
     ],
     "lists": {
